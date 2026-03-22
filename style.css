@@ -7,7 +7,7 @@
 body {
   line-height: 1.5;
   font-size: 18px;
-  background-color: rgb(225, 214, 204);
+  background-color: rgb(255, 255, 255);
 }
 
 ul {
@@ -22,7 +22,7 @@ ul {
 }
 
 .main {
-  color: blue;
+  color: rgb(0, 0, 0);
   line-height: 2.5;
 }
 
